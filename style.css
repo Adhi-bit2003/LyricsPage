@@ -1,0 +1,10 @@
+div a {
+    text-decoration: none;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+}
+*{
+    background-color: black;
+    color: whitesmoke;
+    text-align: center;
+}
